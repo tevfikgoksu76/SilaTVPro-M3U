@@ -78329,3 +78329,9 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_3366
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_336670&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="Yikmadan.Yap.S01E10" tvg-name="Yıkmadan Yap S01E10" tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/2815bd5b-19d1-4a15-b6fa-0e8bd3c65a05.jpg" group-title="📺 TLC" series-id="Yikmadan.Yap" series-name="Yıkmadan Yap" tvg-type="series" tvg-season="1" tvg-episode="10" season-number="1" episode-number="10",Yıkmadan Yap S01E10
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_336671&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-name="GZT (Yeni URL)" group-title="📺 CANLI TV | YENİ KANALLAR",GZT (Yeni URL)
+https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
+#EXTINF:-1 tvg-name="KAYI TV" group-title="📺 CANLI TV | YENİ KANALLAR",KAYI TV
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+#EXTINF:-1 tvg-name="MojTV" group-title="📺 CANLI TV | YENİ KANALLAR",MojTV
+https://mojhls.wns.live/hls/stream.m3u8
