@@ -158441,3 +158441,22 @@ http://ckyxtrm.site:8080/series/ademclkoglu/18aralikyhg/64095.mkv
 http://ckyxtrm.site:8080/series/ademclkoglu/18aralikyhg/64096.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Nocturne S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8lJUO9wnD53Dxq0B2E4SoBBt0Cy.jpg" group-title="Amazon Prime",Nocturne S01 E07
 http://ckyxtrm.site:8080/series/ademclkoglu/18aralikyhg/64097.mkv
+
+#EXTINF:-1 tvg-id="" tvg-name="TeleNews" group-title="🔴 CANLI TV | Haber",TeleNews
+https://telenews.cdn-yayin.tr/telenews/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Kayı TV" group-title="🔴 CANLI TV | Genel",Kayı TV
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Moj TV" group-title="🔴 CANLI TV | Genel",Moj TV
+https://mojhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pati TV" group-title="🔴 CANLI TV | Genel",Pati TV
+https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cine 5" group-title="🔴 CANLI TV | Sinema",Cine 5
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Yaban Hayatı" group-title="🔴 CANLI TV | Belgesel",Yaban Hayatı
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/hayvan.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Hz.Yusuf" group-title="🔴 CANLI TV | Dini",Hz.Yusuf
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/hz-yusuf.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cem TV" group-title="🔴 CANLI TV | Genel",Cem TV
+https://panel.5gtvhosting.com:2020/hls/cemtv/cemtv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TiviBu Spor" group-title="🔴 CANLI TV | Spor",TiviBu Spor
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
