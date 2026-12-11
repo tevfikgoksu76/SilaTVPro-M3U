@@ -142056,3 +142056,11 @@ https://ha.vixolity.com/vs/tt1951265/
 
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://tr.web.img3.acsta.net/pictures/15/10/23/15/48/155491.jpg" group-title="🎬 TÜRKÇE DUBLAJ FİLMLER",Açlık Oyunları Alaycı Kuş Bölüm 2 2015
 https://ha.vixolity.com/vs/tt1951266/
+#EXTINF:-1 tvg-name="TELE NEWS (YENİ LİNK)" group-title="📺 CANLI TV | YENİ KANALLAR",TELE NEWS (YENİ LİNK)
+https://telenews.cdn-yayin.tr/telenews/index.m3u8
+#EXTINF:-1 tvg-name="KAYI TV" group-title="📺 CANLI TV | YENİ KANALLAR",KAYI TV
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+#EXTINF:-1 tvg-name="MOJ TV" group-title="📺 CANLI TV | YENİ KANALLAR",MOJ TV
+https://mojhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="TİVİBU SPOR" group-title="🔴 CANLI 🏆 SPOR",TİVİBU SPOR
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
