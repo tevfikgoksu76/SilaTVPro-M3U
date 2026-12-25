@@ -142090,6 +142090,3 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 #EXTINF:-1 tvg-id="Egemax" tvg-name="Egemax" tvg-logo="https://www.egemaxtv.com/favicon.ico" group-title="🔴 CANLI TV | YENİ KANALLAR",Egemax
 http://egemaxtv.radyotelekom.com.tr:29010/egemaxtv/egemaxtv/playlist.m3u8
-
-#EXTINF:-1 tvg-name="Ushuaia Belgeseli TEST" group-title="🧪 TEST",Ushuaia Belgeseli - TEST (Ushuaia TV canlı akışı)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
